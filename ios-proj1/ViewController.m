@@ -8,6 +8,8 @@
 #import "ViewController.h"
 
 @interface ViewController ()
+- (IBAction)showName:(UIButton *)sender;
+@property (weak, nonatomic) IBOutlet UILabel *nameLabel;
 
 @end
 
@@ -18,4 +20,7 @@
     // Do any additional setup after loading the view.
 }
 
+- (IBAction)showName:(UIButton *)sender {
+    _nameLabel.text = @"Tasneem";
+}
 @end
