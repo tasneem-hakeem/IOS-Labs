@@ -8,6 +8,9 @@
 #import "ViewController.h"
 
 @interface ViewController ()
+@property (weak, nonatomic) IBOutlet UITextField *inputTextField;
+- (IBAction)showText:(UIButton *)sender;
+@property (weak, nonatomic) IBOutlet UILabel *textLabel;
 
 @end
 
@@ -18,4 +21,10 @@
     // Do any additional setup after loading the view.
 }
 
+- (IBAction)showText:(UIButton *)sender {
+    NSString *inputText = self.inputTextField.text;
+    
+    self.textLabel.text = inputText;
+    
+}
 @end
